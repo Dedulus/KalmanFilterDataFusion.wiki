@@ -4,3 +4,6 @@ The sensor reading is first converted to UTM distance, then the GPS coordinates 
 
 
 In order to augment the data and improve accuracy, the available GSM signal coming from the nearest mobile tower or free Wi-Fi can be used (whenever available) to fuse the reading using a Kalman filter to even improve the accuracy of the sensor readings.
+
+
+![image](https://user-images.githubusercontent.com/101677626/210285631-bc1dfab4-1f26-4be8-ac1e-fb88aebfce76.png)
